@@ -6,7 +6,7 @@ Write to [support@rondell.app](mailto:support@rondell.app) with "Security" in th
 
 ## Check your download
 
-Get Rondell only from [rondell.app](https://rondell.app/download). To check the installer, run this in PowerShell in the folder you saved it to:
+Get Rondell only from [rondell.app](https://rondell.app/download) or the [Releases page](https://github.com/rondell-app/rondell/releases) here. To check the installer, run this in PowerShell in the folder you saved it to:
 
 ```powershell
 Get-FileHash .\RondellApp-win-Setup.exe
