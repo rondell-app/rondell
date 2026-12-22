@@ -22,6 +22,12 @@
 
 <br>
 
+### Über Rondell
+
+Rondell ist eine Windows-App, die deine Werkzeuge in einem Ring um den Mauszeiger anordnet. Halte eine Taste gedrückt, bewege die Maus zu einem Button und lass los. Der Ring kann sich nach der App richten, in der du gerade bist, und nach dem, was du markiert hast: Text, Dateien oder gar nichts.
+
+Die Buttons können Text umschreiben und übersetzen, Fragen mit KI beantworten, Dateien finden, Apps öffnen, Notizen anlegen, Kopiertes zurückholen, Text vom Bildschirm lesen und Musik, Lautstärke und Helligkeit steuern. Du kannst auch einen eigenen Button beschreiben, und Rondell baut ihn aus Aktionen, die du lesen und ändern kannst. KI ist optional: Sie läuft auf deinem PC oder über deinen eigenen Anbieter.
+
 ### Loslegen
 
 1. [Lade Rondell herunter](https://rondell.app/download) und starte den Installer.

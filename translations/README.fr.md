@@ -22,6 +22,12 @@
 
 <br>
 
+### Rondell en bref
+
+Rondell est une application Windows qui place vos outils dans un anneau autour du curseur. Maintenez une touche, allez vers un bouton et relâchez. L'anneau peut changer selon l'application ouverte et ce que vous avez sélectionné : du texte, des fichiers ou rien du tout.
+
+Les boutons peuvent réécrire et traduire un texte, répondre à des questions avec l'IA, trouver des fichiers, ouvrir des applications, prendre des notes, retrouver ce que vous avez copié, lire le texte à l'écran et régler la musique, le volume et la luminosité. Vous pouvez aussi décrire votre propre bouton, et Rondell le crée avec des actions que vous pouvez lire et modifier. L'IA est facultative : elle tourne sur votre PC ou passe par votre propre fournisseur.
+
 ### Pour commencer
 
 1. [Téléchargez Rondell](https://rondell.app/download) et lancez l'installateur.

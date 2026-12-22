@@ -22,6 +22,12 @@
 
 <br>
 
+### About Rondell
+
+Rondell is a Windows app that puts your tools in a ring around the cursor. Hold a key, move toward a pill and let go. The ring can change with the app you're in and with what you've selected: text, files or nothing at all.
+
+Pills can rewrite and translate text, answer questions with AI, find files, open apps, take notes, bring back things you copied, read text from your screen, and control music, volume and brightness. You can also describe a pill of your own, and Rondell builds it from actions you can read and change. AI is optional: it runs on your PC or through your own provider.
+
 ### Get started
 
 1. [Download Rondell](https://rondell.app/download) and run the installer.
