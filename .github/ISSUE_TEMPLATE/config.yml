@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: License, payment or refund
+    url: https://rondell.app/support
+    about: These need private details, so please write to us instead.
+  - name: How do I...?
+    url: https://rondell.app/docs
+    about: The docs cover setup, AI, file search and every action.
